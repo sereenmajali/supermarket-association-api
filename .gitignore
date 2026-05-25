@@ -1,0 +1,4 @@
+.idea/
+__pycache__/
+*.pyc
+optimized_association_rules_results.csv
